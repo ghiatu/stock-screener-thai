@@ -2186,5 +2186,37 @@
   "SCP.BK": {
     "last_updated": "2026-12-16T04:48:32.421403",
     "in_earnings_season": false
+  },
+  "BGC.BK": {
+    "last_updated": "2026-12-21T19:40:32.745883",
+    "in_earnings_season": false
+  },
+  "CHIC.BK": {
+    "last_updated": "2026-12-21T19:41:27.585866",
+    "in_earnings_season": false
+  },
+  "DEXON.BK": {
+    "last_updated": "2026-12-21T19:42:15.763112",
+    "in_earnings_season": false
+  },
+  "FPI.BK": {
+    "last_updated": "2026-12-21T19:42:55.814573",
+    "in_earnings_season": false
+  },
+  "NATION.BK": {
+    "last_updated": "2026-12-21T19:46:16.782544",
+    "in_earnings_season": false
+  },
+  "PHG.BK": {
+    "last_updated": "2026-12-21T19:47:10.687447",
+    "in_earnings_season": false
+  },
+  "THREH.BK": {
+    "last_updated": "2026-12-21T19:51:16.768189",
+    "in_earnings_season": false
+  },
+  "TRV.BK": {
+    "last_updated": "2026-12-21T19:52:12.733229",
+    "in_earnings_season": false
   }
 }
