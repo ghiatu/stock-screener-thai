@@ -2218,5 +2218,21 @@
   "TRV.BK": {
     "last_updated": "2026-12-21T19:52:12.733229",
     "in_earnings_season": false
+  },
+  "NCH.BK": {
+    "last_updated": "2026-12-23T17:06:45.429561",
+    "in_earnings_season": false
+  },
+  "SCI.BK": {
+    "last_updated": "2026-12-23T17:09:28.484344",
+    "in_earnings_season": false
+  },
+  "SORKON.BK": {
+    "last_updated": "2026-12-23T17:10:21.479744",
+    "in_earnings_season": false
+  },
+  "TMD.BK": {
+    "last_updated": "2026-12-23T17:12:02.432103",
+    "in_earnings_season": false
   }
 }
